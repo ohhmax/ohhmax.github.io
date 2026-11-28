@@ -163,6 +163,10 @@ function initProjectModal() {
     modal.classList.remove('active');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    const mediaElem = document.getElementById('modalProjectMedia');
+    const modalVideoFrame = document.getElementById('modalProjectVideoFrame');
+    renderProjectVideoFrame(null, modalVideoFrame, null);
+    if (mediaElem) mediaElem.classList.remove('has-video');
   }
 
   if (backdrop) backdrop.addEventListener('click', closeModal);
@@ -193,6 +197,47 @@ function initProjectModal() {
     });
   }
 }
+
+// Extract 11-character YouTube video ID from youtu.be or youtube.com URLs
+function getYouTubeEmbedId(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== 'string') return '';
+  const match = rawUrl.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|shorts\/|watch\?v=|v\/))([A-Za-z0-9_-]{11})/);
+  return match ? match[1] : '';
+}
+
+// Shared responsive 16:9 YouTube iframe renderer for project detail and modal
+function renderProjectVideoFrame(sectionEl, frameEl, project) {
+  if (!frameEl) return false;
+  frameEl.innerHTML = '';
+
+  const videoId = project ? getYouTubeEmbedId(project.youtubeUrl || project.videoUrl) : '';
+  if (!videoId) {
+    frameEl.hidden = true;
+    if (sectionEl) sectionEl.hidden = true;
+    return false;
+  }
+
+  const iframe = document.createElement('iframe');
+  iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?rel=0`;
+  iframe.title = `${(project.title || project.name || 'Project')} Video Demonstration`;
+  iframe.loading = 'lazy';
+  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+  iframe.allowFullscreen = true;
+
+  frameEl.appendChild(iframe);
+  frameEl.hidden = false;
+  if (sectionEl) sectionEl.hidden = false;
+  return true;
+}
+
+window.clearProjectDetailVideo = function() {
+  renderProjectVideoFrame(
+    document.getElementById('detailProjectVideoSection'),
+    document.getElementById('detailProjectVideoFrame'),
+    null
+  );
+};
 
 // Clean Project Repository and Web Links Renderer (Zero Fluff, Only Direct Technical URLs)
 function renderProjectActionButtons(container, project) {
@@ -296,16 +341,26 @@ function openProjectModal(project) {
     impElem.textContent = project.details?.impact || 'Ensures high throughput, automated failover, and fault-tolerant continuous uptime.';
   }
 
-  // Handle Project Image Preview (Uncropped Contain)
+  // Handle Project Video Frame or Image Preview (Uncropped Contain)
   const mediaElem = document.getElementById('modalProjectMedia');
   const imgElem = document.getElementById('modalProjectImg');
+  const modalVideoFrame = document.getElementById('modalProjectVideoFrame');
   const imgSrc = project.image || project.img;
-  if (mediaElem && imgElem) {
-    if (imgSrc) {
+  if (mediaElem) {
+    const hasVideo = renderProjectVideoFrame(mediaElem, modalVideoFrame, project);
+    if (hasVideo) {
+      if (imgElem) imgElem.style.display = 'none';
+      mediaElem.classList.add('has-video');
+      mediaElem.style.display = 'block';
+    } else if (imgElem && imgSrc) {
+      mediaElem.classList.remove('has-video');
       imgElem.src = imgSrc;
       imgElem.alt = project.title || project.name || 'Project Preview';
+      imgElem.style.display = '';
       mediaElem.style.display = 'flex';
     } else {
+      mediaElem.classList.remove('has-video');
+      if (imgElem) imgElem.style.display = 'none';
       mediaElem.style.display = 'none';
     }
   }
@@ -387,6 +442,8 @@ function openProjectDetail(project) {
   const crumbTitle = document.getElementById('detailBreadcrumbTitle');
   const detailTitle = document.getElementById('detailProjectTitle');
   const detailDesc = document.getElementById('detailProjectDesc');
+  const detailVideoSection = document.getElementById('detailProjectVideoSection');
+  const detailVideoFrame = document.getElementById('detailProjectVideoFrame');
   const detailProblem = document.getElementById('detailProjectProblem');
   const detailSolution = document.getElementById('detailProjectSolution');
   const detailImpact = document.getElementById('detailProjectImpact');
@@ -398,6 +455,7 @@ function openProjectDetail(project) {
   if (crumbTitle) crumbTitle.textContent = shortName;
   if (detailTitle) detailTitle.textContent = shortName;
   if (detailDesc) detailDesc.textContent = project.description || 'Production system engineered by Mahendra Mali (Max).';
+  renderProjectVideoFrame(detailVideoSection, detailVideoFrame, project);
 
   if (detailProblem) {
     detailProblem.textContent = project.details?.problem || 'Engineered to overcome high latency, hardware resets, and unreliable carrier coverage.';
@@ -620,6 +678,9 @@ async function populateProjects() {
       const activeBadgeHtml = ((p.status && p.status.includes('Active')) || p.activeDevelopment)
         ? '<span class="project-active-badge"><span class="pulse-dot"></span> Active Dev</span>'
         : '';
+      const videoBadgeHtml = getYouTubeEmbedId(p.youtubeUrl || p.videoUrl)
+        ? '<span class="project-video-badge"><i class="fa-brands fa-youtube"></i> Video</span>'
+        : '';
 
       const shortName = p.name || p.title;
 
@@ -628,7 +689,7 @@ async function populateProjects() {
           <div class="project-compact-main">
             <div class="project-compact-title-wrap">
               <h3 class="project-compact-title">${shortName}</h3>
-              ${activeBadgeHtml}
+              ${activeBadgeHtml}${videoBadgeHtml}
             </div>
             <p class="project-compact-desc">${p.description || 'Enterprise system engineered by Mahendra Mali'}</p>
           </div>

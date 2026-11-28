@@ -36,6 +36,7 @@ window.PROJECTS_DATA = [
     "status": "In Active Development",
     "docUrl": "https://ohhmax.github.io/maxnet",
     "liveUrl": "https://ohhmax.github.io/maxnet",
+    "youtubeUrl": "https://youtu.be/CAdfNm7PBDw",
     "description": "Enterprise-grade OpenWrt Linux 6.18 distribution engineered for JioRouter AX6000 & AirFiber IDU Series (Qualcomm IPQ9574/IPQ9554 & MediaTek MT7986A). Features dual-modem SuperSpeed USB 3.0 5G tethering, ADB modem telemetry, Qualcomm PPE hardware offload, and sub-80ms reactive WebUI.",
     "details": {
       "problem": "Stock ISP router firmware severely bottlenecks hardware capabilities, blocks USB 3.0 5G modem tethering, restricts Wi-Fi 6 channels, and bloats RAM usage leading to instability and lack of user control.",

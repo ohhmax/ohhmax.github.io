@@ -13542,3 +13542,75 @@ html[data-theme="light"] .portfolio-pages-directory .directory-pill-link:hover {
   background: rgba(245, 158, 11, 0.08);
 }
 
+/* Project YouTube Video Frame & List Badge */
+.project-detail-video-section[hidden],
+.project-video-frame[hidden] {
+  display: none !important;
+}
+
+.project-detail-video-section {
+  margin: 18px 0 24px;
+}
+
+.project-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #05070d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.project-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.project-modal-media.has-video {
+  height: auto;
+  display: block;
+  padding: 0;
+  background: #05070d;
+}
+
+.project-modal-video-frame {
+  border: 0;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.project-video-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.32);
+  padding: 2px 7px;
+  border-radius: 999px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+body.light-theme .project-video-frame,
+html[data-theme="light"] .project-video-frame {
+  border-color: rgba(15, 23, 42, 0.14);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
+}
+
+body.light-theme .project-video-badge,
+html[data-theme="light"] .project-video-badge {
+  color: #dc2626;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+

@@ -158,6 +158,25 @@
       background: rgba(56, 189, 248, 0.1);
       border-color: var(--cyan);
       color: var(--cyan);
+    }
+    .seo-video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin-top: 14px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #05070d;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .seo-video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
       transform: translateY(-2px);
     }
     .seo-actions { display: flex; gap: 14px; justify-content: center; margin-top: 36px; flex-wrap: wrap; }
@@ -205,7 +224,10 @@
         <p><strong>Engineered Solution:</strong> Engineered an optimized AArch64 OpenWrt Linux 6.18 firmware integrating Qualcomm PPE hardware acceleration, custom multi-packet USB 3.0 aggregation drivers, dual-band 160MHz Wi-Fi 6, built-in ADB modem telemetry daemon, and a lightweight sub-80ms SPA WebUI.</p>
         <p><strong>Verified Impact:</strong> Delivers sustained multi-gigabit routing, over 300% throughput boost on 5G cellular tethering, frees more than 50% system RAM, and provides automated zero-config OTA firmware upgrades.</p>
         <div class="meta-tag-list"><span class="meta-tag">OpenWrt</span> <span class="meta-tag">Linux 6.18</span> <span class="meta-tag">Qualcomm IPQ9574</span> <span class="meta-tag">MediaTek MT7986A</span> <span class="meta-tag">5G Tethering</span> <span class="meta-tag">Jio AX6000</span> <span class="meta-tag">Wi-Fi 6</span> <span class="meta-tag">Networking</span></div>
-        <p><strong>Project Links:</strong> <a href="https://ohhmax.github.io/maxnet" target="_blank" rel="noopener">Live Demo / Docs</a> &bull; <a href="https://github.com/ohhmax/maxnet" target="_blank" rel="noopener">GitHub Repository</a> &bull; <a href="https://gitlab.com/ohhmax/maxnet" target="_blank" rel="noopener">GitLab Repository</a></p>
+        <p><strong>Project Links:</strong> <a href="https://ohhmax.github.io/maxnet" target="_blank" rel="noopener">Live Demo / Docs</a> &bull; <a href="https://github.com/ohhmax/maxnet" target="_blank" rel="noopener">GitHub Repository</a> &bull; <a href="https://gitlab.com/ohhmax/maxnet" target="_blank" rel="noopener">GitLab Repository</a> &bull; <a href="https://youtu.be/CAdfNm7PBDw" target="_blank" rel="noopener">YouTube Video</a></p>
+        <div class="seo-video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/CAdfNm7PBDw?rel=0" title="MAXNET Router OS - Jio AirFiber Setup and Features Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
       </div>
       <div class="seo-card-item">
         <h3>MaxAI - On-Device Autonomous AI Runtime & Local Agent System</h3>

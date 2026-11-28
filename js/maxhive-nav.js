@@ -2205,6 +2205,10 @@
       initStyle.remove();
     }
 
+    if (normalizedPage !== 'project-detail' && typeof window.clearProjectDetailVideo === 'function') {
+      window.clearProjectDetailVideo();
+    }
+
     if (normalizedPage === 'testimonials' && typeof window.initTestimonialsAutoScroll === 'function') {
       setTimeout(window.initTestimonialsAutoScroll, 120);
     }

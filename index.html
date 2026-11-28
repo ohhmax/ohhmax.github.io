@@ -188,7 +188,7 @@
   <link rel="preload" as="image" href="./assets/img/moments/moment_2.webp" fetchpriority="high">
 
   <!-- Core Local Stylesheets (Zero-Layout-Shift Direct Render) -->
-  <link rel="stylesheet" href="./css/style.min.css?v=3.9.12">
+  <link rel="stylesheet" href="./css/style.min.css?v=3.9.13">
   <link rel="stylesheet" href="./css/maxhive-nav.min.css?v=3.9.9">
   <link rel="stylesheet" href="./css/gallery.min.css?v=3.9.9" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="./css/gallery.min.css?v=3.9.9"></noscript>
@@ -7995,6 +7995,7 @@
               <p class="seo-project-problem"><strong>Engineering Challenge:</strong> Stock ISP router firmware severely bottlenecks hardware capabilities, blocks USB 3.0 5G modem tethering, restricts Wi-Fi 6 channels, and bloats RAM usage leading to instability and lack of user control.</p>
               <p class="seo-project-solution"><strong>Technical Solution:</strong> Engineered an optimized AArch64 OpenWrt Linux 6.18 firmware integrating Qualcomm PPE hardware acceleration, custom multi-packet USB 3.0 aggregation drivers, dual-band 160MHz Wi-Fi 6, built-in ADB modem telemetry daemon, and a lightweight sub-80ms SPA WebUI.</p>
               <p class="seo-project-impact"><strong>Engineered Impact:</strong> Delivers sustained multi-gigabit routing, over 300% throughput boost on 5G cellular tethering, frees more than 50% system RAM, and provides automated zero-config OTA firmware upgrades.</p>
+              <p class="seo-project-video"><strong>Video Demo:</strong> <a href="https://youtu.be/CAdfNm7PBDw" target="_blank" rel="noopener">Watch MaxNet OS Full Setup &amp; Features on YouTube</a></p>
             </article>
 
             <article class="seo-project-card" id="seo-project-maxai">
@@ -8206,6 +8207,11 @@
           <p class="legal-lead" id="detailProjectDesc">
             High-performance on-device AI runtime engineered for sub-second offline neural execution.
           </p>
+
+          <div class="project-detail-video-section" id="detailProjectVideoSection" hidden>
+            <h3 class="legal-subheading"><i class="fa-brands fa-youtube" style="color: #ef4444;"></i> Video Demonstration</h3>
+            <div class="project-video-frame" id="detailProjectVideoFrame" hidden></div>
+          </div>
 
           <h3 class="legal-subheading"><i class="fa-solid fa-triangle-exclamation" style="color: #f59e0b;"></i> Engineering Challenge</h3>
           <p id="detailProjectProblem">
@@ -9087,6 +9093,7 @@
       <div class="project-modal-body">
         <div class="project-modal-media" id="modalProjectMedia">
           <img id="modalProjectImg" src="" alt="Project Visual Preview" class="project-modal-img" loading="lazy">
+          <div id="modalProjectVideoFrame" class="project-video-frame project-modal-video-frame" hidden></div>
         </div>
 
         <div class="project-modal-section">
@@ -9596,14 +9603,17 @@
   </div>
   <!-- Core Standalone Modules & UI Scripts -->
   <script defer src="./js/moments-data.min.js?v=3.9.12"></script>
-  <script defer src="./js/maxhive-nav.min.js?v=3.9.11"></script>
-  <script defer src="./js/script.min.js?v=3.9.13"></script>
+  <script defer src="./js/maxhive-nav.min.js?v=3.9.12"></script>
+  <script defer src="./js/script.min.js?v=3.9.14"></script>
   <script defer src="./js/conatct-form.min.js?v=3.9.9"></script>
   <script>
     (function () {
+      var deferredLoaded = false;
       function loadDeferredScripts() {
+        if (deferredLoaded) return;
+        deferredLoaded = true;
         var scripts = [
-          './js/projects-data.min.js?v=3.9.9',
+          './js/projects-data.min.js?v=3.9.10',
           './js/captions.min.js?v=3.9.9',
           './js/portfolio-gallery.min.js?v=3.9.9',
           './js/testimonials.min.js?v=3.9.9',
@@ -9614,17 +9624,29 @@
           var s = document.createElement('script');
           s.src = src;
           s.defer = true;
+          if (src.indexOf('projects-data') !== -1) {
+            s.onload = function () {
+              if (typeof populateProjects === 'function') populateProjects();
+              var h = (window.location.hash || '').replace(/^#/, '');
+              if (/^projects?-[a-z0-9]/i.test(h) && h.toLowerCase() !== 'project-detail' && typeof window.openProjectByName === 'function') {
+                window.openProjectByName(h);
+              }
+            };
+          }
           document.body.appendChild(s);
         });
       }
       function scheduleDeferred() {
-        if ('requestIdleCallback' in window) {
+        var h = window.location.hash || '';
+        if (/^#?projects?/i.test(h)) {
+          loadDeferredScripts();
+        } else if ('requestIdleCallback' in window) {
           requestIdleCallback(loadDeferredScripts, { timeout: 3500 });
         } else {
           setTimeout(loadDeferredScripts, 2500);
         }
       }
-      if (document.readyState === 'complete') {
+      if (/^#?projects?/i.test(window.location.hash || '') || document.readyState === 'complete') {
         scheduleDeferred();
       } else {
         window.addEventListener('load', scheduleDeferred, { once: true });
