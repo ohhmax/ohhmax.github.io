@@ -16,7 +16,7 @@ async function generateResumeExports() {
 
   const chromePath = candidates.find(p => fs.existsSync(p));
   const htmlPath = path.resolve(__dirname, 'index.html');
-  const fileUrl = 'file://' + htmlPath;
+  const fileUrl = 'file://' + htmlPath + '?export=1';
 
   if (!chromePath) {
     console.error('Chrome executable not found in candidates:', candidates);
@@ -47,8 +47,10 @@ async function generateResumeExports() {
     await page.goto(fileUrl, { waitUntil: 'networkidle0' });
     await new Promise(r => setTimeout(r, 1000));
     await page.evaluate(() => {
-      const tb = document.getElementById('toolbar');
-      if (tb) tb.style.display = 'none';
+      const dock = document.getElementById('resumeFloatingDock');
+      if (dock) dock.style.display = 'none';
+      const toast = document.getElementById('resumeToast');
+      if (toast) toast.style.display = 'none';
       document.body.style.padding = '0';
       document.body.style.backgroundColor = '#ffffff';
     });
@@ -73,8 +75,13 @@ async function generateResumeExports() {
   if (!puppeteerSuccess) {
     console.log('Exporting PDF via Chrome headless CLI...');
     execSync(`"${chromePath}" --headless=new --no-sandbox --disable-gpu --print-to-pdf="${pdfPath}" "${fileUrl}"`, { stdio: 'inherit' });
-    console.log('Exporting PNG via Chrome headless CLI...');
-    execSync(`"${chromePath}" --headless=new --no-sandbox --disable-gpu --window-size=1200,1697 --force-device-scale-factor=2 --screenshot="${pngPath}" "${fileUrl}"`, { stdio: 'inherit' });
+    console.log('Exporting PNG via pdftoppm / Chrome headless CLI...');
+    const pngPrefix = pngPath.replace(/\.png$/i, '');
+    try {
+      execSync(`pdftoppm -png -r 200 -singlefile "${pdfPath}" "${pngPrefix}"`, { stdio: 'inherit' });
+    } catch (e) {
+      execSync(`"${chromePath}" --headless=new --no-sandbox --disable-gpu --window-size=1024,1448 --force-device-scale-factor=2 --screenshot="${pngPath}" "${fileUrl}"`, { stdio: 'inherit' });
+    }
   }
 
   // Sync to out directories if they exist

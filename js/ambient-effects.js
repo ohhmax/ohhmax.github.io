@@ -590,52 +590,38 @@
   let cursorLoopRunning = false;
   const isFinePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
 
-  function updateCursorPosition() {
-    cursorX += (mouseX - cursorX) * 0.28;
-    cursorY += (mouseY - cursorY) * 0.28;
-
-    if (cursorDot) {
-      cursorDot.style.left = `${cursorX}px`;
-      cursorDot.style.top = `${cursorY}px`;
-    }
-
-    // Only continue looping if cursor has not yet reached the target
-    const deltaX = Math.abs(mouseX - cursorX);
-    const deltaY = Math.abs(mouseY - cursorY);
-    if (deltaX > 0.1 || deltaY > 0.1) {
-      cursorRafId = requestAnimationFrame(updateCursorPosition);
-    } else {
-      cursorRafId = null;
-      cursorLoopRunning = false;
-    }
-  }
-
-  function startCursorLoop() {
-    if (!cursorLoopRunning) {
-      cursorLoopRunning = true;
-      cursorRafId = requestAnimationFrame(updateCursorPosition);
-    }
-  }
-
   function initCursorFollower() {
     if (!cursorDot || !isFinePointer) return;
 
-    window.addEventListener('mousemove', (e) => {
-      cursorDot.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0) translate(-50%, -50%)`;
-    }, { passive: true });
+    let latestX = -100;
+    let latestY = -100;
+    let cursorRaf = 0;
+    let isHovered = false;
 
-    // Interactive Hover States
-    const interactiveSelectors = 'a, button, input, textarea, [role="button"]';
-    document.addEventListener('mouseover', (e) => {
-      const target = e.target.closest(interactiveSelectors);
-      if (target) {
-        cursorDot.classList.add('hovered');
+    window.addEventListener('mousemove', (e) => {
+      latestX = e.clientX;
+      latestY = e.clientY;
+      if (!cursorRaf) {
+        cursorRaf = requestAnimationFrame(() => {
+          cursorRaf = 0;
+          cursorDot.style.transform = `translate3d(${latestX}px, ${latestY}px, 0) translate(-50%, -50%)`;
+        });
       }
     }, { passive: true });
 
-    document.addEventListener('mouseout', (e) => {
-      const target = e.target.closest(interactiveSelectors);
-      if (target) {
+    // Interactive Hover States (guarded so child SVG moves do not thrash classList)
+    const interactiveSelectors = 'a, button, input, textarea, [role="button"]';
+    document.addEventListener('mouseover', (e) => {
+      const hovered = Boolean(e.target && e.target.closest && e.target.closest(interactiveSelectors));
+      if (hovered !== isHovered) {
+        isHovered = hovered;
+        cursorDot.classList.toggle('hovered', hovered);
+      }
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', () => {
+      if (isHovered) {
+        isHovered = false;
         cursorDot.classList.remove('hovered');
       }
     }, { passive: true });
@@ -754,10 +740,6 @@
 
     document.addEventListener('visibilitychange', () => {
       isPageVisible = !document.hidden;
-      if (isPageVisible && !bgAnimationFrameId) {
-        bgFrameCount = 0;
-        bgAnimationFrameId = requestAnimationFrame(renderLoop);
-      }
     });
   }
 

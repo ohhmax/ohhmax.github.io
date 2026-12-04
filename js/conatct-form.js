@@ -52,6 +52,7 @@ let selectedAttachmentFiles = [];
  */
 function triggerHaptic(pattern = [10]) {
   if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+    if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
     try {
       navigator.vibrate(pattern);
     } catch (e) {}

@@ -6,6 +6,10 @@
 <html lang="en">
 
 <head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
   <!-- Google tag (gtag.js) - Deferred to Idle to protect Main Thread -->
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -30,15 +34,6 @@
       setTimeout(loadGtag, 6000);
     })();
   </script>
-
-  <!-- Character encoding -->
-  <meta charset="UTF-8">
-
-  <!-- Compatibility with modern browsers -->
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-  <!-- Responsive viewport -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
   <!-- Author, Copyright & AI Agent Governance Policy -->
   <meta name="author" content="Mahendra Mali (Max)">
@@ -188,10 +183,10 @@
   <link rel="preload" as="image" href="./assets/img/moments/moment_2.webp" fetchpriority="high">
 
   <!-- Core Local Stylesheets (Zero-Layout-Shift Direct Render) -->
-  <link rel="stylesheet" href="./css/style.min.css?v=3.9.13">
-  <link rel="stylesheet" href="./css/maxhive-nav.min.css?v=3.9.9">
-  <link rel="stylesheet" href="./css/gallery.min.css?v=3.9.9" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="./css/gallery.min.css?v=3.9.9"></noscript>
+  <link rel="stylesheet" href="./css/style.min.css?v=3.9.14">
+  <link rel="stylesheet" href="./css/maxhive-nav.min.css?v=3.9.10">
+  <link rel="stylesheet" href="./css/gallery.min.css?v=3.9.10" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="./css/gallery.min.css?v=3.9.10"></noscript>
   <link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css"></noscript>
 
@@ -1128,7 +1123,7 @@
           </button>
 
           <!-- Vertical Dropdown Chevron Button (Directly beneath theme toggle) -->
-          <button class="info_more-btn" data-sidebar-btn aria-label="Toggle Contact Details" title="Show more info">
+          <button class="info_more-btn" type="button" data-sidebar-btn aria-label="Toggle Contact Details" title="Show more info">
             <i class="fa-solid fa-chevron-down"></i>
           </button>
         </div>
@@ -9078,7 +9073,7 @@
   <div id="projectModal" class="project-modal" style="display: none;" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
     <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
     <div class="project-modal-card">
-      <button class="project-modal-close" id="projectModalCloseBtn" aria-label="Close modal">
+      <button type="button" class="project-modal-close" id="projectModalCloseBtn" aria-label="Close modal">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
@@ -9123,13 +9118,13 @@
   <div id="certModal" class="cert-modal" style="display: none;" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Certificate Preview">
     <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
     <div class="cert-modal-card">
-      <button class="cert-modal-close" id="certModalCloseBtn" aria-label="Close modal">
+      <button type="button" class="cert-modal-close" id="certModalCloseBtn" aria-label="Close modal">
         <i class="fa-solid fa-xmark"></i>
       </button>
-      <button class="cert-nav-btn prev" id="certModalPrevBtn" aria-label="Previous Certificate">
+      <button type="button" class="cert-nav-btn prev" id="certModalPrevBtn" aria-label="Previous Certificate">
         <i class="fa-solid fa-chevron-left"></i>
       </button>
-      <button class="cert-nav-btn next" id="certModalNextBtn" aria-label="Next Certificate">
+      <button type="button" class="cert-nav-btn next" id="certModalNextBtn" aria-label="Next Certificate">
         <i class="fa-solid fa-chevron-right"></i>
       </button>
       <div class="cert-modal-body">
@@ -9451,16 +9446,16 @@
           <div class="bubble-arrow"></div>
         </div>
 
-        <button id="maxhiveMascotBtn" class="maxhive-mascot-btn" aria-label="&lt; P U C H U /&gt; - Open Navigation Menu" title="Robotic AI Mascot - Tap for Menu">
+        <button type="button" id="maxhiveMascotBtn" class="maxhive-mascot-btn" title="Robotic AI Mascot - Tap for Menu">
           <div class="maxhive-mascot-glow-ring"></div>
           
           <!-- Close Icon Overlay (Shows when menu opened) -->
-          <div class="maxhive-mascot-close-icon">
+          <div class="maxhive-mascot-close-icon" aria-hidden="true">
             <i class="fa-solid fa-xmark"></i>
           </div>
 
           <!-- Interactive Robot Face Pro Vector Head (All 40 Emotes Supported) -->
-          <svg id="maxhiveRobotHead" class="maxhive-robot-head robot-face-pro" viewBox="36 48 208 168" aria-label="Max AI Interactive Robot" role="img" data-emotion="happy">
+          <svg id="maxhiveRobotHead" class="maxhive-robot-head robot-face-pro" viewBox="36 48 208 168" aria-hidden="true" data-emotion="happy">
             <defs>
               <linearGradient id="robotProHg" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0" style="stop-color:currentColor;stop-opacity:.22"/>
@@ -9486,7 +9481,7 @@
               <g id="robotFx"></g>
             </g>
           </svg>
-          <span class="maxhive-mascot-tag">&lt; P U C H U /&gt;</span>
+          <span class="maxhive-mascot-tag">&lt; P U C H U /&gt;</span><span class="sr-only"> Open Navigation Menu</span>
 
         </button>
       </div>
@@ -9511,7 +9506,7 @@
   <div class="modal-container" data-modal-container style="display: none;" role="dialog" aria-modal="true" aria-label="Testimonial Details">
     <div class="overlay" data-overlay></div>
     <section class="testimonials-modal">
-      <button class="modal-close-btn" data-modal-close-btn aria-label="Close modal">
+      <button type="button" class="modal-close-btn" data-modal-close-btn aria-label="Close modal">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
@@ -9603,9 +9598,9 @@
   </div>
   <!-- Core Standalone Modules & UI Scripts -->
   <script defer src="./js/moments-data.min.js?v=3.9.12"></script>
-  <script defer src="./js/maxhive-nav.min.js?v=3.9.12"></script>
-  <script defer src="./js/script.min.js?v=3.9.14"></script>
-  <script defer src="./js/conatct-form.min.js?v=3.9.9"></script>
+  <script defer src="./js/maxhive-nav.min.js?v=3.9.13"></script>
+  <script defer src="./js/script.min.js?v=3.9.15"></script>
+  <script defer src="./js/conatct-form.min.js?v=3.9.10"></script>
   <script>
     (function () {
       var deferredLoaded = false;
@@ -9617,7 +9612,7 @@
           './js/captions.min.js?v=3.9.9',
           './js/portfolio-gallery.min.js?v=3.9.9',
           './js/testimonials.min.js?v=3.9.9',
-          './js/ambient-effects.min.js?v=3.9.9',
+          './js/ambient-effects.min.js?v=3.9.10',
           './js/four-d-sensor-engine.min.js?v=3.9.9'
         ];
         scripts.forEach(function (src) {

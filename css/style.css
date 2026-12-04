@@ -13613,4 +13613,27 @@ html[data-theme="light"] .project-video-badge {
   border-color: #fecaca;
 }
 
+/* Smooth GPU Interaction & Layout Containment */
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.project-compact-row,
+.compact-testimonial-row,
+.service-item,
+.timeline-item,
+.moments-slider-box {
+  contain: layout style;
+}
+
+.seo-crawler-directory,
+.seo-crawler-project-index {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+
 

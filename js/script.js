@@ -40,7 +40,7 @@ const sidebarBtn = document.querySelector('[data-sidebar-btn]');
 if (sidebarBtn && sidebar) {
   sidebarBtn.addEventListener('click', function (e) {
     e.stopPropagation();
-    if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+    if (typeof navigator !== 'undefined' && 'vibrate' in navigator && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) {
       try { navigator.vibrate([10]); } catch (e) {}
     }
     elementToggleFunc(sidebar);
@@ -65,7 +65,7 @@ const avatarBox = document.getElementById('avatarBox');
 if (avatarBox) {
   avatarBox.addEventListener('click', function () {
     if (avatarBox.classList.contains('is-flipping')) return;
-    if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+    if (typeof navigator !== 'undefined' && 'vibrate' in navigator && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) {
       try { navigator.vibrate([15]); } catch (e) {}
     }
     if (window.MaxHive && typeof window.MaxHive.setEmotion === 'function') {

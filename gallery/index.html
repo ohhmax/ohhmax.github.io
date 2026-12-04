@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-T4QKFS53YQ"></script>
   <script>
@@ -13,8 +16,6 @@
     });
   </script>
 
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gallery | Mahendra Mali (Max)</title>
   <meta name="description" content="Official visual gallery archive of Mahendra Mali (Max): 133 verified photos and video reels of national science fair exhibitions and hardware prototypes.">
   <meta name="keywords" content="Mahendra Mali Gallery, Max Portfolio Photos, NCERT Science Exhibition Raipur, GCERT State Gold Medal, IoT Hardware Prototypes, Video Reels, Full-Stack Developer">
@@ -47,8 +48,10 @@
   <link rel="shortcut icon" href="/assets/img/logo/favicon.ico" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=optional" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=optional" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/assets/vendor/fontawesome/css/all.min.css"></noscript>
 
   <!-- Schema.org JSON-LD Structured Data for Search Engines & AI Bots -->
   <script type="application/ld+json">
@@ -2226,7 +2229,7 @@
       --accent-gold: #f59e0b;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
-      --text-dim: #64748b;
+      --text-dim: #94a3b8;
       --chip-bg: rgba(255, 255, 255, 0.05);
       --font-main: 'Poppins', -apple-system, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -2242,7 +2245,7 @@
       --accent-purple: #9333ea;
       --text-main: #0f172a;
       --text-muted: #475569;
-      --text-dim: #64748b;
+      --text-dim: #475569;
       --chip-bg: rgba(0, 0, 0, 0.04);
     }
 
@@ -2309,7 +2312,7 @@
       text-decoration: none;
       font-weight: 500;
       font-size: 0.88rem;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .nav-home-btn:hover {
@@ -2346,7 +2349,7 @@
       justify-content: center;
       cursor: pointer;
       font-size: 0.95rem;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .theme-toggle-btn:hover {
@@ -2489,7 +2492,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .filter-btn:hover {
@@ -2602,6 +2605,9 @@
       display: block;
       transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease, border-color 0.25s ease;
       position: relative;
+      content-visibility: auto;
+      contain-intrinsic-size: 300px 400px;
+      contain: layout style;
     }
 
     .gallery-pin-card:hover {
@@ -2706,7 +2712,7 @@
       justify-content: center;
       font-size: 1.2rem;
       pointer-events: none;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
     }
 
@@ -2768,7 +2774,7 @@
       cursor: pointer;
       text-decoration: none;
       font-size: 0.78rem;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .pin-action-icon-btn:hover {
@@ -2827,7 +2833,7 @@
       cursor: pointer;
       z-index: 10;
       font-size: 1rem;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .lightbox-close-btn:hover {
@@ -2853,7 +2859,7 @@
       justify-content: center;
       cursor: pointer;
       z-index: 10;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .lightbox-nav-btn:hover {
@@ -3002,7 +3008,7 @@
       font-weight: 700;
       font-size: 0.95rem;
       text-decoration: none;
-      transition: all 0.2s ease;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .btn-return-home:hover {
@@ -3038,7 +3044,7 @@
         Chronological archive of 133 verified national science exhibition merit honors, 
         resonant wireless EV prototypes, Linux kernel lab consoles, video reels, and personal portraits (2017 to 2026).
       </p>
-      <img src="/assets/img/og/og-gallery-1200x630.png" alt="Gallery | Mahendra Mali (Max)" class="gallery-hero-banner" width="1200" height="320">
+      <img src="/assets/img/og/og-gallery-1200x630.png" alt="Gallery | Mahendra Mali (Max)" class="gallery-hero-banner" width="1200" height="320" fetchpriority="high" decoding="sync">
     </section>
 
     <!-- Search & Dual-Filter Toolbar -->
@@ -3152,11 +3158,11 @@
                   data-badge="Tech"
                   data-tags="Midnight Portrait, Garden Courtyard, Night Flash, Summer Night">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2026-33')" role="button" tabindex="0" aria-label="View Greenery Courtyard Midnight Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2026-33</span>
                 <span class="pin-year-badge">2026</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3211,11 +3217,11 @@
                   data-badge="Tech"
                   data-tags="Engineering Fellowship, Peer Friendship, Team Spirit, Milestone Moment">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2026-30')" role="button" tabindex="0" aria-label="View Fellowship &amp; Peer Collaboration Moment in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2026-30</span>
                 <span class="pin-year-badge">2026</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3270,11 +3276,11 @@
                   data-badge="Tech"
                   data-tags="Candid Smiles, Project Defense, Student Joy, Celebration">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2026-31')" role="button" tabindex="0" aria-label="View Engineering Fellowship Candid Snapshot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2026-31</span>
                 <span class="pin-year-badge">2026</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3329,11 +3335,11 @@
                   data-badge="Tech"
                   data-tags="Colleagues Pose, Academic Success, Career Launch, Fellowship">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2026-32')" role="button" tabindex="0" aria-label="View Campus Colleagues Celebratory Pose in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2026-32</span>
                 <span class="pin-year-badge">2026</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3388,11 +3394,11 @@
                   data-badge="Tech"
                   data-tags="Autumn Night, Streetlight Glow, Bokeh Portrait, Atmospheric Ambience">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2026-35')" role="button" tabindex="0" aria-label="View Autumn Evening Campus Ambience Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2026-35</span>
                 <span class="pin-year-badge">2026</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3460,11 +3466,11 @@
                   data-badge="Tech"
                   data-tags="Postgraduate Life, MCA Studies, Morning Light, Monsoon Season">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2025-24')" role="button" tabindex="0" aria-label="View Postgraduate Monsoon Morning Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2025-24</span>
                 <span class="pin-year-badge">2025</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3519,11 +3525,11 @@
                   data-badge="Tech"
                   data-tags="Academic Corridor, Morning Sunshine, Campus Walk, Engineering Department">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2025-29')" role="button" tabindex="0" aria-label="View Morning Sunshine Campus Corridor Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2025-29</span>
                 <span class="pin-year-badge">2025</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3578,11 +3584,11 @@
                   data-badge="Tech"
                   data-tags="Campus Quadrangle, University Grounds, Student Life, Afternoon Light">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2025-28')" role="button" tabindex="0" aria-label="View Campus Quadrangle Afternoon Pose in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2025-28</span>
                 <span class="pin-year-badge">2025</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3650,11 +3656,11 @@
                   data-badge="Tech"
                   data-tags="Ultra HD, Festival Moments, Sharp Detail, Cultural Vibe">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2024-27')" role="button" tabindex="0" aria-label="View Ultra High Resolution Festival Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2024-27</span>
                 <span class="pin-year-badge">2024</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3709,11 +3715,11 @@
                   data-badge="Tech"
                   data-tags="Portfolio Poster, QR Code, Mobile Apps, Graphic Design, Developer Brand">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-career-portfolio-poster-01')" role="button" tabindex="0" aria-label="View Mahendra Mali 'Passionate About Tech?' Portfolio Showcase Poster in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAREER-PORTFOLIO-POSTER-01</span>
                 <span class="pin-year-badge">2024</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-microchip" style="color: #f59e0b;"></i>
                 <span>Tech</span>
               </span>
@@ -3768,11 +3774,11 @@
                   data-badge="Tech"
                   data-tags="Matrix Cyber, Green Neon, Surrealist Art, Cyber Aesthetics">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2024-41')" role="button" tabindex="0" aria-label="View Cybernetic Matrix Green Surrealist Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2024-41</span>
                 <span class="pin-year-badge">2024</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #c084fc;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #c084fc;">
                 <i class="fa-solid fa-microchip" style="color: #c084fc;"></i>
                 <span>Tech</span>
               </span>
@@ -3827,11 +3833,11 @@
                   data-badge="Tech"
                   data-tags="Computational Photo, Custom Curves, Sensor Tuning, Portrait Art">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2024-34')" role="button" tabindex="0" aria-label="View Creative XML Tuned Sensor Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2024-34</span>
                 <span class="pin-year-badge">2024</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -3886,11 +3892,11 @@
                   data-badge="Reels"
                   data-tags="Snappy Reel, High Energy, Fast Edits, Creative Clip">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-11')" role="button" tabindex="0" aria-label="View Short Dynamic Pacing Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-11</span>
                 <span class="pin-year-badge">2024</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -3945,11 +3951,11 @@
                   data-badge="Reels"
                   data-tags="Travel Documentary, Landmark Reel, Cinematic Tour, Exploration">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2024-12')" role="button" tabindex="0" aria-label="View Extended Travel &amp; Landmark Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2024-12</span>
                 <span class="pin-year-badge">2024</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -4017,11 +4023,11 @@
                   data-badge="Tech"
                   data-tags="Winter Portrait, Candid Moment, Natural Lighting, GCam Capture">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-19')" role="button" tabindex="0" aria-label="View Winter Afternoon Candid Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-19</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -4076,11 +4082,11 @@
                   data-badge="Tech"
                   data-tags="Streetwear, Casual Portrait, Spring Sunshine, Student Life">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-20')" role="button" tabindex="0" aria-label="View Spring Afternoon Casual Style Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-20</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -4135,11 +4141,11 @@
                   data-badge="Tech"
                   data-tags="Forest Emerald, Conceptual Art, Cinematic Vignette, Moody Palette">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-40')" role="button" tabindex="0" aria-label="View Moody Forest Emerald Conceptual Edit in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-40</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #c084fc;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #c084fc;">
                 <i class="fa-solid fa-microchip" style="color: #c084fc;"></i>
                 <span>Tech</span>
               </span>
@@ -4194,11 +4200,11 @@
                   data-badge="Tech"
                   data-tags="Low Light, Moody Portrait, Monsoon Season, Atmospheric">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-21')" role="button" tabindex="0" aria-label="View Monsoon Evening Moody Portrait Shot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-21</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -4253,11 +4259,11 @@
                   data-badge="Tech"
                   data-tags="Aspect Ratio, Mobile Viewport, Display Testing, AMOLED Bench">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-tech-lab-2023-14')" role="button" tabindex="0" aria-label="View Mobile Image Viewer Aspect Ratio Analysis in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TEC-2023-14</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-microchip" style="color: #38bdf8;"></i>
                 <span>Tech</span>
               </span>
@@ -4312,11 +4318,11 @@
                   data-badge="Tech"
                   data-tags="Linux Terminal, Matrix Code, Bash Scripting, Cyber Aesthetic, Workstation">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-work-linux-01')" role="button" tabindex="0" aria-label="View Linux Terminal Matrix Reflection on Keyboard Setup in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> WORK-LINUX-01</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #22c55e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #22c55e;">
                 <i class="fa-solid fa-microchip" style="color: #22c55e;"></i>
                 <span>Tech</span>
               </span>
@@ -4371,11 +4377,11 @@
                   data-badge="Tech"
                   data-tags="Developer Sprint, Late Night Coding, Quiet Focus, Engineering Mindset">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-23')" role="button" tabindex="0" aria-label="View Late Night Focus &amp; Developer Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-23</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -4430,11 +4436,11 @@
                   data-badge="Tech"
                   data-tags="Streetwear Fashion, Poster Design, High Contrast, Creative Layering">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-38')" role="button" tabindex="0" aria-label="View High Contrast Streetwear Fashion Graphic in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-38</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #c084fc;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #c084fc;">
                 <i class="fa-solid fa-microchip" style="color: #c084fc;"></i>
                 <span>Tech</span>
               </span>
@@ -4489,11 +4495,11 @@
                   data-badge="Tech"
                   data-tags="Hardware Debugging, Tactile Keypad, Linux Shell, Embedded Prototyping">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-work-hardware-01')" role="button" tabindex="0" aria-label="View Handheld Hardware Controller &amp; Linux Shell Debugging in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> WORK-HARDWARE-01</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #22c55e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #22c55e;">
                 <i class="fa-solid fa-microchip" style="color: #22c55e;"></i>
                 <span>Tech</span>
               </span>
@@ -4548,11 +4554,11 @@
                   data-badge="Tech"
                   data-tags="Photo Editor, Color Grading, UI Calibration, Digital Media">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-tech-lab-2023-13')" role="button" tabindex="0" aria-label="View Gallery Photo Editor Color Grading Session in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TEC-2023-13</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-microchip" style="color: #38bdf8;"></i>
                 <span>Tech</span>
               </span>
@@ -4607,11 +4613,11 @@
                   data-badge="Tech"
                   data-tags="Cyberpunk Silhouette, Emerald Contour, Graphic Design, Futuristic Art">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-37')" role="button" tabindex="0" aria-label="View Cyberpunk Emerald Silhouette Graphic Art in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-37</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #c084fc;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #c084fc;">
                 <i class="fa-solid fa-microchip" style="color: #c084fc;"></i>
                 <span>Tech</span>
               </span>
@@ -4666,11 +4672,11 @@
                   data-badge="Tech"
                   data-tags="Cinematic Lighting, Indoor Framing, Ambient Highlights, Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-22')" role="button" tabindex="0" aria-label="View Cinematic Ambient Room Lighting Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-22</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -4725,11 +4731,11 @@
                   data-badge="Reels"
                   data-tags="Study Break, Student Life, Peer Fellowship, Campus Memory">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-09')" role="button" tabindex="0" aria-label="View Student Life &amp; Study Break Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-09</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -4784,11 +4790,11 @@
                   data-badge="Reels"
                   data-tags="Style Check, Mirror Reel, Fashion Snapshot, Streetwear">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-07')" role="button" tabindex="0" aria-label="View Quick Mirror Style Check Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-07</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -4843,11 +4849,11 @@
                   data-badge="Reels"
                   data-tags="Evening Stroll, Outdoor Ambience, Travel Reel, Twilight Walk">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-06')" role="button" tabindex="0" aria-label="View Outdoor Evening Walkthrough Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-06</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -4902,11 +4908,11 @@
                   data-badge="Reels"
                   data-tags="Video Reel, Campus Life, Mobile Video, Cinematic">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-01')" role="button" tabindex="0" aria-label="View Mobile Creative Lifestyle Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-01</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -4961,11 +4967,11 @@
                   data-badge="Reels"
                   data-tags="Fellowship, College Gathering, Celebration, Group Reel">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-03')" role="button" tabindex="0" aria-label="View Friends Gathering &amp; Celebration Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-03</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -5020,11 +5026,11 @@
                   data-badge="Reels"
                   data-tags="Creative Reel, Indoor Ambience, Lighting, Short Clip">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-04')" role="button" tabindex="0" aria-label="View Creative Indoor Ambience Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-04</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -5079,11 +5085,11 @@
                   data-badge="Reels"
                   data-tags="Student Friends, College Hangout, Laughter, Campus Life">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-05')" role="button" tabindex="0" aria-label="View College Friends Hangout Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-05</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -5138,11 +5144,11 @@
                   data-badge="Reels"
                   data-tags="Urban Transit, City Tour, Travel Video, Exploration">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-10')" role="button" tabindex="0" aria-label="View City Exploration &amp; Transit Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-10</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -5197,11 +5203,11 @@
                   data-badge="Reels"
                   data-tags="Campus Walk, Leisure Reel, Student Moments, Short Video">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-02')" role="button" tabindex="0" aria-label="View Casual Campus Leisure Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-02</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -5256,11 +5262,11 @@
                   data-badge="Reels"
                   data-tags="Candid Video, Creative Edit, Dynamic Pacing, Reel">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-videos-2023-08')" role="button" tabindex="0" aria-label="View Candid Creative Moment Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> VID-2023-08</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fb7185;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fb7185;">
                 <i class="fa-solid fa-clapperboard" style="color: #fb7185;"></i>
                 <span>Reels</span>
               </span>
@@ -5315,11 +5321,11 @@
                   data-badge="Me"
                   data-tags="Vintage Sepia, Film Grain, Square Art, Warm Nostalgia">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2023-39')" role="button" tabindex="0" aria-label="View Warm Sepia Vintage Square Photo Art in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2023-39</span>
                 <span class="pin-year-badge">2023</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #c084fc;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #c084fc;">
                 <i class="fa-solid fa-user" style="color: #c084fc;"></i>
                 <span>Me</span>
               </span>
@@ -5387,11 +5393,11 @@
                   data-badge="Tech"
                   data-tags="Campus Life, Natural Lighting, Outdoor Portrait, Undergraduate">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2022-18')" role="button" tabindex="0" aria-label="View Summer Afternoon Outdoor Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2022-18</span>
                 <span class="pin-year-badge">2022</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -5446,11 +5452,11 @@
                   data-badge="Tech"
                   data-tags="Duotone Art, Neon Glow, PicsArt Edit, Visual Graphic">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2022-36')" role="button" tabindex="0" aria-label="View Creative Neon Blue Duotone Art Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2022-36</span>
                 <span class="pin-year-badge">2022</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #c084fc;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #c084fc;">
                 <i class="fa-solid fa-microchip" style="color: #c084fc;"></i>
                 <span>Tech</span>
               </span>
@@ -5518,11 +5524,11 @@
                   data-badge="Reels"
                   data-tags="Video Reel, Mirror Montage, Urban Style, TikTok Aesthetic">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-mirror-montage-01')" role="button" tabindex="0" aria-label="View Stylized Multi-Angle Mirror Selfie Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-MIRROR-MONTAGE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5577,11 +5583,11 @@
                   data-badge="Reels"
                   data-tags="Casual Reel, Fun Filter, Evening Vibe, Smartphone Video">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-selfie-horns-01')" role="button" tabindex="0" aria-label="View Relaxed Evening Bedroom Selfie Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-SELFIE-HORNS-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5636,11 +5642,11 @@
                   data-badge="Reels"
                   data-tags="Morning Walk, Green Lawn, Sneakers, Relaxing Reel">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-outdoor-walk-01')" role="button" tabindex="0" aria-label="View Morning Stroll on Lush Green Lawn Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-OUTDOOR-WALK-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5695,11 +5701,11 @@
                   data-badge="Reels"
                   data-tags="Studio Tour, Acoustic Suite, Tech Office, Branding">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-studio-tour-01')" role="button" tabindex="0" aria-label="View High-Tech Corporate Office &amp; Audio Studio Tour Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-STUDIO-TOUR-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5754,11 +5760,11 @@
                   data-badge="Reels"
                   data-tags="Studio Reel, High Key, Yellow Tee, Fashion Video">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-studio-fashion-01')" role="button" tabindex="0" aria-label="View High-Key White Studio Photoshoot Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-STUDIO-FASHION-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5813,11 +5819,11 @@
                   data-badge="Reels"
                   data-tags="Workout Reel, Bicep Curls, Gym Video, Fitness Motivation">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-fitness-workout-01')" role="button" tabindex="0" aria-label="View Heavy Dumbbell Bicep Curl Fitness Workout Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-FITNESS-WORKOUT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5872,11 +5878,11 @@
                   data-badge="Reels"
                   data-tags="Gym Pump, Fitness Reel, Post Workout, Muscle Tone">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-gym-mirror-01')" role="button" tabindex="0" aria-label="View Fitness Training Post-Workout Mirror Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-GYM-MIRROR-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5931,11 +5937,11 @@
                   data-badge="Reels"
                   data-tags="Matrix Reel, Terminal Code, Cyberpunk, Developer Reel">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-cyber-matrix-01')" role="button" tabindex="0" aria-label="View Fast-Scrolling Green Matrix Code Terminal Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-CYBER-MATRIX-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -5990,11 +5996,11 @@
                   data-badge="Reels"
                   data-tags="Blue Neon, Neon Cube, Artistic Reel, Silhouette">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-blue-neon-cube-01')" role="button" tabindex="0" aria-label="View Electric Blue Neon Cube Silhouette Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-BLUE-NEON-CUBE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -6049,11 +6055,11 @@
                   data-badge="Reels"
                   data-tags="Electric Bicycle, E-Bike Test, Clean Mobility, Campus Test Ride">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-proto-ebike-ride-01')" role="button" tabindex="0" aria-label="View Custom Electric Bicycle Campus Test Ride Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PROTO-EBIKE-RIDE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -6108,11 +6114,11 @@
                   data-badge="Reels"
                   data-tags="Campus Scooter, Hostel Life, Student Ride, Fun Reel">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-scooter-hostel-01')" role="button" tabindex="0" aria-label="View Campus Scooter Ride in Front of Hostel Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-SCOOTER-HOSTEL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -6167,11 +6173,11 @@
                   data-badge="Reels"
                   data-tags="Cricket Match, Campus Sports, Student Life, University Grounds">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-reel-sports-cricket-01')" role="button" tabindex="0" aria-label="View Campus Cricket Match Action Shot Video Reel in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> REEL-SPORTS-CRICKET-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-clapperboard" style="color: #f59e0b;"></i>
                 <span>Reels</span>
               </span>
@@ -6226,11 +6232,11 @@
                   data-badge="Me"
                   data-tags="Marble Temple, Spiritual Heritage, Courtyard Walk, Gujarat Temple">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-temple-marble-01')" role="button" tabindex="0" aria-label="View White Marble Heritage Temple Courtyard Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-TEMPLE-MARBLE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-user" style="color: #f59e0b;"></i>
                 <span>Me</span>
               </span>
@@ -6285,11 +6291,11 @@
                   data-badge="Me"
                   data-tags="White Desert, Denim Shirt, Salt Flat, Outdoor Shoot">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-desert-01')" role="button" tabindex="0" aria-label="View White Desert Salt Flat Outdoor Photoshoot Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-DESERT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -6344,11 +6350,11 @@
                   data-badge="Me"
                   data-tags="Railway Map, Western Railway, Transit Concourse, Gujarat Routes">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-railway-map-01')" role="button" tabindex="0" aria-label="View Western Railway Gujarat Route Map Landmark Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-RAILWAY-MAP-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -6403,11 +6409,11 @@
                   data-badge="Me"
                   data-tags="Wedding Reception, Lilac Shirt, Celebration, Fairy Light Curtain">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-wedding-01')" role="button" tabindex="0" aria-label="View Wedding Reception Celebration in Lilac Purple Shirt in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-WEDDING-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -6462,11 +6468,11 @@
                   data-badge="Me"
                   data-tags="Violet Neon, Tiled Wall, Ambient Light, Mood Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-purple-01')" role="button" tabindex="0" aria-label="View Violet Ambient Neon Backlit Wall Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-PURPLE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -6521,11 +6527,11 @@
                   data-badge="Me"
                   data-tags="Student Life, University Corridor, Backpack Collage, Campus Memories">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-campus-backpack-collage-01')" role="button" tabindex="0" aria-label="View University Corridor Student Life 10-Frame Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAMPUS-BACKPACK-COLLAGE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -6580,11 +6586,11 @@
                   data-badge="Me"
                   data-tags="Triple Face, Surreal Edit, Conceptual Portrait, Dark Aesthetic">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-art-triple-face-01')" role="button" tabindex="0" aria-label="View Triple Face Expression Conceptual Dark Edit in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> ART-TRIPLE-FACE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -6639,11 +6645,11 @@
                   data-badge="Me"
                   data-tags="DOPE Streetwear, Railway Engine, Urban Vibe, Travel Shoot">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-railway-dope-01')" role="button" tabindex="0" aria-label="View Train Locomotive Shoot with 'DOPE' Streetwear Tag in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-RAILWAY-DOPE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -6698,11 +6704,11 @@
                   data-badge="Me"
                   data-tags="Traditional Kurta, White Kurta Pajama, Indian Festivity, Cultural Day">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-traditional-white-kurta-01')" role="button" tabindex="0" aria-label="View Traditional Indian Celebration in Pristine White Kurta in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRADITIONAL-WHITE-KURTA-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-user" style="color: #f59e0b;"></i>
                 <span>Me</span>
               </span>
@@ -6757,11 +6763,11 @@
                   data-badge="Me"
                   data-tags="Studio Portrait, Thoughtful Pose, Warm Lighting, Mahendra Mali">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-studio-01')" role="button" tabindex="0" aria-label="View Thoughtful Studio Portrait with Chin on Hand in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-STUDIO-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -6816,11 +6822,11 @@
                   data-badge="Me"
                   data-tags="Sun Temple, Ancient Heritage, Stone Carving, Gujarat History">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-suntemple-01')" role="button" tabindex="0" aria-label="View Sun Temple Heritage Monument Stone Architecture Walk in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-SUNTEMPLE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-user" style="color: #f59e0b;"></i>
                 <span>Me</span>
               </span>
@@ -6875,11 +6881,11 @@
                   data-badge="Me"
                   data-tags="Rooftop Shoot, Formal Attire, Blue Shirt, Urban Terrace">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-rooftop-01')" role="button" tabindex="0" aria-label="View Rooftop Terrace Portrait in Light Blue Formal Shirt in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-ROOFTOP-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -6934,11 +6940,11 @@
                   data-badge="Me"
                   data-tags="Resort Stroll, Grey Shirt, Landscaped Rockery, Formal Style">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-resort-01')" role="button" tabindex="0" aria-label="View Resort Paver Courtyard Stroll in Grey Formal Shirt in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-RESORT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -6993,11 +6999,11 @@
                   data-badge="Me"
                   data-tags="Rainbow Neon, Neon Corridor, Tracksuit, Vibrant Colors">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-neontube-01')" role="button" tabindex="0" aria-label="View Rainbow Vertical Neon Tubes Hallway Shoot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-NEONTUBE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -7052,11 +7058,11 @@
                   data-badge="Me"
                   data-tags="Railway Footbridge, Steel Overpass, Urban Architecture, Travel Shoot">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-footbridge-01')" role="button" tabindex="0" aria-label="View Railway Station Steel Overpass Footbridge Photoshoot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-FOOTBRIDGE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7111,11 +7117,11 @@
                   data-badge="Me"
                   data-tags="Lightning FX, Purple Aura, Digital Edit, Creative Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-art-lightning-01')" role="button" tabindex="0" aria-label="View Purple Lightning Bolt Aura Digital Art Edit in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> ART-LIGHTNING-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -7170,11 +7176,11 @@
                   data-badge="Me"
                   data-tags="Window Light, Dusk Light, Moody Silhouette, Contemplative">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-window-01')" role="button" tabindex="0" aria-label="View Pensive Window Light Silhouette Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-WINDOW-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7229,11 +7235,11 @@
                   data-badge="Me"
                   data-tags="Train Journey, Passenger Coach, Student Commute, Travel Collage">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-metro-train-01')" role="button" tabindex="0" aria-label="View Passenger Train Coach Transit Journey Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-METRO-TRAIN-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7288,11 +7294,11 @@
                   data-badge="Me"
                   data-tags="Night Street, Film Grain, Urban Walk, City Lights">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-night-01')" role="button" tabindex="0" aria-label="View Night City Market Street Walk with Backpack in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-NIGHT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -7347,11 +7353,11 @@
                   data-badge="Me"
                   data-tags="Window Sunlight, Smartwatch, Natural Lighting, Casual Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-window-02')" role="button" tabindex="0" aria-label="View Natural Daylight Window Portrait with Smartwatch in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-WINDOW-02</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -7406,11 +7412,11 @@
                   data-badge="Me"
                   data-tags="Nadabet, Indo-Pak Border, Seema Darshan, National Landmark, Border Post">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-nadabet-border-01')" role="button" tabindex="0" aria-label="View Nadabet Indo-Pak Border Seema Darshan Monument in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-NADABET-BORDER-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7465,11 +7471,11 @@
                   data-badge="Me"
                   data-tags="Nadabet, National Flag, Border Memorial, Historic Monument">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-nadabet-memorial-01')" role="button" tabindex="0" aria-label="View Nadabet Border Flagpost &amp; Heritage Pillar Shoot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-NADABET-MEMORIAL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7524,11 +7530,11 @@
                   data-badge="Me"
                   data-tags="Mint Phone, Mirror Selfie, In One I'm All, Style">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-mint-01')" role="button" tabindex="0" aria-label="View Mirror Selfie Collage with 'In One I'm All' Caption in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-MINT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -7583,11 +7589,11 @@
                   data-badge="Me"
                   data-tags="Urban Fashion, Refuse to Lose, Masked Style, Mahendra Mali">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-urban-01')" role="button" tabindex="0" aria-label="View Max in Urban Streetwear with 'Refuse to Lose' Badge in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-URBAN-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -7642,11 +7648,11 @@
                   data-badge="Me"
                   data-tags="MacBook Pro, Apple Hardware, Retina Display, Developer Workstation">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-work-macbook-screen-01')" role="button" tabindex="0" aria-label="View MacBook Pro Retina Display Workstation Setup in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> WORK-MACBOOK-SCREEN-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #22c55e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #22c55e;">
                 <i class="fa-solid fa-user" style="color: #22c55e;"></i>
                 <span>Me</span>
               </span>
@@ -7701,11 +7707,11 @@
                   data-badge="Me"
                   data-tags="Nature Staircase, Forest Walk, Cyan Tee, Hill Sanctuary">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-staircase-01')" role="button" tabindex="0" aria-label="View Lush Green Woodland Red Stone Staircase Walk in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-STAIRCASE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7760,11 +7766,11 @@
                   data-badge="Me"
                   data-tags="Executive Look, White Shirt, Low Angle, Sharp Formal">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-formal-01')" role="button" tabindex="0" aria-label="View Low-Angle Outdoor Executive Look in White Formal Shirt in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-FORMAL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -7819,11 +7825,11 @@
                   data-badge="Me"
                   data-tags="Purple Neon, Lounge Atmosphere, Evening Shoot, Nightlife">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-club-01')" role="button" tabindex="0" aria-label="View Lounge Ambient Purple Neon Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-CLUB-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -7878,11 +7884,11 @@
                   data-badge="Me"
                   data-tags="Indian Railways, Diesel Locomotive, Train Tracks, Industrial Travel">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-railway-01')" role="button" tabindex="0" aria-label="View Indian Railways Diesel Locomotive Engine Track Shoot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-RAILWAY-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -7937,11 +7943,11 @@
                   data-badge="Me"
                   data-tags="Mirror Selfie, Hotel Stay, Travel, Personal Archive">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-mirror-01')" role="button" tabindex="0" aria-label="View Hotel Suite Vanity Mirror Selfie in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-MIRROR-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -7996,11 +8002,11 @@
                   data-badge="Me"
                   data-tags="Highway Overpass, Sunglasses, Urban Geometry, Skyline">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-overpass-01')" role="button" tabindex="0" aria-label="View Highway Overpass Walkway Portrait in Sunglasses in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-OVERPASS-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -8055,11 +8061,11 @@
                   data-badge="Me"
                   data-tags="Gym Workout, Mirror Selfie, Fitness Lifestyle, Music Player Graphic">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-fitness-gym-mirror-01')" role="button" tabindex="0" aria-label="View Gym Workout Mirror Selfie with 'Photograph' UI Player in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> FITNESS-GYM-MIRROR-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #eab308;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #eab308;">
                 <i class="fa-solid fa-user" style="color: #eab308;"></i>
                 <span>Me</span>
               </span>
@@ -8114,11 +8120,11 @@
                   data-badge="Me"
                   data-tags="Gym Conditioning, Full Body, Gold Shirt, Fitness Club">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-fitness-gym-full-01')" role="button" tabindex="0" aria-label="View Gym Fitness Full-Body Conditioning Pose in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> FITNESS-GYM-FULL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #eab308;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #eab308;">
                 <i class="fa-solid fa-user" style="color: #eab308;"></i>
                 <span>Me</span>
               </span>
@@ -8173,11 +8179,11 @@
                   data-badge="Me"
                   data-tags="Swiss Ball, Core Workout, Gym Training, Fitness Center">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-fitness-swissball-01')" role="button" tabindex="0" aria-label="View Gym Core Training on Blue Swiss Balance Ball in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> FITNESS-SWISSBALL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #eab308;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #eab308;">
                 <i class="fa-solid fa-user" style="color: #eab308;"></i>
                 <span>Me</span>
               </span>
@@ -8232,11 +8238,11 @@
                   data-badge="Me"
                   data-tags="Free Weights, Dumbbells, Gym Mirror, Strength Training">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-fitness-dumbbell-01')" role="button" tabindex="0" aria-label="View Free Weights Dumbbell Rack Fitness Mirror Check in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> FITNESS-DUMBBELL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #eab308;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #eab308;">
                 <i class="fa-solid fa-user" style="color: #eab308;"></i>
                 <span>Me</span>
               </span>
@@ -8291,11 +8297,11 @@
                   data-badge="Me"
                   data-tags="Eyeglasses, Grey Shirt, Formal Style, Mahendra Mali">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-formal-03')" role="button" tabindex="0" aria-label="View Formal Indoor Portrait with Sleek Eyeglasses in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-FORMAL-03</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -8350,11 +8356,11 @@
                   data-badge="Me"
                   data-tags="Nehru Jacket, Sky Blue Vest, Wedding Look, Traditional Elegance">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-traditional-nehru-vest-01')" role="button" tabindex="0" aria-label="View Festive Wedding Look in Sky-Blue Nehru Waistcoat in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRADITIONAL-NEHRU-VEST-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-user" style="color: #f59e0b;"></i>
                 <span>Me</span>
               </span>
@@ -8409,11 +8415,11 @@
                   data-badge="Me"
                   data-tags="Wedding Reception, Navy Turtleneck, Banquet Hall, Celebration">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-event-01')" role="button" tabindex="0" aria-label="View Festive Banquet Event Portrait in Navy Turtleneck in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-EVENT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -8468,11 +8474,11 @@
                   data-badge="Me"
                   data-tags="Executive Portrait, Maroon Shirt, Smartwatch, Professional Style">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-formal-02')" role="button" tabindex="0" aria-label="View Executive Portrait in Maroon Shirt Adjusting Smartwatch in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-FORMAL-02</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -8527,11 +8533,11 @@
                   data-badge="Me"
                   data-tags="Garden Cafe, Fairy Lights, Orange Chairs, Evening Lounge">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-cafe-01')" role="button" tabindex="0" aria-label="View Evening Garden Cafe Lounge Under Fairy Lights in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-CAFE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -8586,11 +8592,11 @@
                   data-badge="Me"
                   data-tags="Photo Collage, Multiple Poses, Casual Studio, Photo Grid">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-collage-01')" role="button" tabindex="0" aria-label="View Dynamic Multi-Pose Expressions Studio Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-COLLAGE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -8645,11 +8651,11 @@
                   data-badge="Me"
                   data-tags="Dual Tone, Split Lighting, Teal and Purple, Studio Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-neondual-01')" role="button" tabindex="0" aria-label="View Dual-Tone Blue and Purple Neon Ambient Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-NEONDUAL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -8704,11 +8710,11 @@
                   data-badge="Me"
                   data-tags="Diwali Kurta, Olive Green, Traditional Attire, Indian Festival, Celebration">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-traditional-diwali-kurta-01')" role="button" tabindex="0" aria-label="View Diwali Festival Celebration in Embroidered Olive Kurta in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRADITIONAL-DIWALI-KURTA-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-user" style="color: #f59e0b;"></i>
                 <span>Me</span>
               </span>
@@ -8763,11 +8769,11 @@
                   data-badge="Me"
                   data-tags="Grunge Edit, Film Burn, Backlit, Artistic Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-grunge-01')" role="button" tabindex="0" aria-label="View Dark Grunge Rim-Light Portrait with Backpack in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-GRUNGE-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -8822,11 +8828,11 @@
                   data-badge="Me"
                   data-tags="Cyberpunk, Neon Tubes, Crossed Lights, Futuristic Portrait">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-cyberpunk-01')" role="button" tabindex="0" aria-label="View Cyberpunk Neon X-Crossed Lighting Studio Shoot in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-CYBERPUNK-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -8881,11 +8887,11 @@
                   data-badge="Me"
                   data-tags="Crimson Light, ProMax.XT, Red Ambient, Creative Edit">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-redmood-01')" role="button" tabindex="0" aria-label="View Crimson Ambient Mood Shoot with 'ProMax.XT' Watermark in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-REDMOOD-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #ef4444;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #ef4444;">
                 <i class="fa-solid fa-user" style="color: #ef4444;"></i>
                 <span>Me</span>
               </span>
@@ -8940,11 +8946,11 @@
                   data-badge="Me"
                   data-tags="macOS Interface, Window Pane, Creative Layout, Digital Design">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-art-macos-windows-01')" role="button" tabindex="0" aria-label="View Creative Dual macOS Window Graphic Portrait Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> ART-MACOS-WINDOWS-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -8999,11 +9005,11 @@
                   data-badge="Me"
                   data-tags="Campus Plaza, University Walk, Casual Outfit, College Days">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-campus-walkway-01')" role="button" tabindex="0" aria-label="View College Campus Plaza Evening Walk Candid in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAMPUS-WALKWAY-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -9058,11 +9064,11 @@
                   data-badge="Me"
                   data-tags="Cinematic Lighting, Blue Neon, Silhouette, Studio Shoot">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-cinematic-01')" role="button" tabindex="0" aria-label="View Cinematic Blue Contour Studio Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-CINEMATIC-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -9117,11 +9123,11 @@
                   data-badge="Me"
                   data-tags="Purple Tee, Korean Lettering, Casual Selfie, Relaxed Look">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-casual-01')" role="button" tabindex="0" aria-label="View Casual Purple Tee Selfie with Korean Lettering Edit in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-CASUAL-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -9176,11 +9182,11 @@
                   data-badge="Me"
                   data-tags="Bandana Style, Streetwear, Close Up Selfie, Hairstyle">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-bandana-01')" role="button" tabindex="0" aria-label="View Bandana &amp; Face Mask Streetwear Selfie in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-BANDANA-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -9235,11 +9241,11 @@
                   data-badge="Me"
                   data-tags="Navy Tracksuit, College Hallway, Sporty Look, Student Lifestyle">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-campus-tracksuit-01')" role="button" tabindex="0" aria-label="View Athletic Navy Tracksuit University Corridor Collage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAMPUS-TRACKSUIT-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-user" style="color: #f43f5e;"></i>
                 <span>Me</span>
               </span>
@@ -9294,11 +9300,11 @@
                   data-badge="Me"
                   data-tags="Ashoka Pillar, National Emblem, Cultural Mural, Art Gallery">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-museum-01')" role="button" tabindex="0" aria-label="View Ashoka Lion Capital Cultural Wall Pose in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-MUSEUM-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-user" style="color: #f59e0b;"></i>
                 <span>Me</span>
               </span>
@@ -9353,11 +9359,11 @@
                   data-badge="Me"
                   data-tags="Alan Walker, AW Logo, EDM Tribute, Signature Mask">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-alanwalker-01')" role="button" tabindex="0" aria-label="View Alan Walker Fan Tribute Portrait in Signature AW Mask in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-ALANWALKER-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-user" style="color: #38bdf8;"></i>
                 <span>Me</span>
               </span>
@@ -9412,11 +9418,11 @@
                   data-badge="Me"
                   data-tags="Neon Heart, Shot in the Max, Digital Edit, Creative Vibe">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-heart-01')" role="button" tabindex="0" aria-label="View 'Shot in the Max' Neon Glow Heart Aesthetic Edit in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-HEART-01</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-user" style="color: #a855f7;"></i>
                 <span>Me</span>
               </span>
@@ -9471,11 +9477,11 @@
                   data-badge="Tech"
                   data-tags="Square Framing, Vintage Vibe, Reflective Study, Early Milestone">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2020-25')" role="button" tabindex="0" aria-label="View Vintage Square Framing Portrait Study in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2020-25</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -9530,11 +9536,11 @@
                   data-badge="Tech"
                   data-tags="Minimalist Portrait, Clean Geometry, Subtle Tone, High Key Contrast">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portraits-2020-26')" role="button" tabindex="0" aria-label="View Minimalist Monochrome Aesthetic Portrait in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> POR-2020-26</span>
                 <span class="pin-year-badge">2021</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #fbbf24;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #fbbf24;">
                 <i class="fa-solid fa-microchip" style="color: #fbbf24;"></i>
                 <span>Tech</span>
               </span>
@@ -9602,11 +9608,11 @@
                   data-badge="Tech"
                   data-tags="Inductive Power, Copper Coils, Electric Vehicle, Resonance Track, Clean Tech">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-proto-car-track-01')" role="button" tabindex="0" aria-label="View Tuning Multi-Coil Inductive Wireless Roadway Track in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PROTO-CAR-TRACK-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-microchip" style="color: #a855f7;"></i>
                 <span>Tech</span>
               </span>
@@ -9661,11 +9667,11 @@
                   data-badge="Reels"
                   data-tags="NCERT Directory, Official Print, Shivam Verma, Mahendra Mali, National Recognition">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-ncert-brochure-01')" role="button" tabindex="0" aria-label="View Official NCERT Directory Featuring 'शिवम वर्मा व महेन्द्र माली' in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-NCERT-BROCHURE-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-clapperboard" style="color: #38bdf8;"></i>
                 <span>Reels</span>
               </span>
@@ -9720,11 +9726,11 @@
                   data-badge="Reels"
                   data-tags="Breaking News, National TV, NCERT Science Fair, Television Feature, National Pride">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-tv-broadcast-01')" role="button" tabindex="0" aria-label="View National TV Broadcast 'Breaking News' Feature on Max in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-TV-BROADCAST-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-clapperboard" style="color: #38bdf8;"></i>
                 <span>Reels</span>
               </span>
@@ -9779,11 +9785,11 @@
                   data-badge="Reels"
                   data-tags="DD News, Television Broadcast, Live Interview, National Media, Press Coverage">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-tv-ddnews-01')" role="button" tabindex="0" aria-label="View Doordarshan (DD News) National Television Live Interview in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-TV-DDNEWS-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-clapperboard" style="color: #38bdf8;"></i>
                 <span>Reels</span>
               </span>
@@ -9838,11 +9844,11 @@
                   data-badge="Moments"
                   data-tags="Purkhauti Muktangan, Cloudy Sky, Meadows, Heritage Park">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-purkhauti-03')" role="button" tabindex="0" aria-label="View Tourists Exploring Heritage Timber Complex Under Clouds in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-PURKHAUTI-03</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -9897,11 +9903,11 @@
                   data-badge="Moments"
                   data-tags="Timber Architecture, Watchtower, Bastar Heritage, Landscape">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-purkhauti-02')" role="button" tabindex="0" aria-label="View Rustic Tribal Wooden Watchtower Monument Architecture in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-PURKHAUTI-02</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -9956,11 +9962,11 @@
                   data-badge="Moments"
                   data-tags="Swimming Pool, Resort Morning, Leisure, Travel Memories">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-travel-resort-pool-01')" role="button" tabindex="0" aria-label="View Resort Swimming Pool &amp; Palm Courtyard Leisure Stroll in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> TRAVEL-RESORT-POOL-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10015,11 +10021,11 @@
                   data-badge="Moments"
                   data-tags="Garden Fun, Playful Pose, Evergreen Trees, Mahendra Mali">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-garden-01')" role="button" tabindex="0" aria-label="View Playful Balanced Pose on Decorative Garden Plinth in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-GARDEN-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-trophy" style="color: #f43f5e;"></i>
                 <span>Moments</span>
               </span>
@@ -10074,11 +10080,11 @@
                   data-badge="Moments"
                   data-tags="NCERT National Winner, Certificate of Merit, National Science Honor, Proud Moment">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-ncert-trophy-01')" role="button" tabindex="0" aria-label="View Official NCERT National Merit Award Presentation Photo in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-NCERT-TROPHY-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10133,11 +10139,11 @@
                   data-badge="Moments"
                   data-tags="Cultural Evening, National Delegates, Auditorium Gathering, Student Life">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-campus-auditorium-01')" role="button" tabindex="0" aria-label="View National Science Exhibition Cultural Evening Auditorium Gathering in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAMPUS-AUDITORIUM-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-trophy" style="color: #f43f5e;"></i>
                 <span>Moments</span>
               </span>
@@ -10192,11 +10198,11 @@
                   data-badge="Moments"
                   data-tags="Television News, Live Interview, Raipur JNNSMEE, Press Reporter, Wireless Car">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-media-interview-01')" role="button" tabindex="0" aria-label="View National Media Interview Snapshot at Exhibition Stall in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-MEDIA-INTERVIEW-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10251,11 +10257,11 @@
                   data-badge="Moments"
                   data-tags="NCERT Raipur, Oscilloscope, Waveform Verification, National Finalists">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-ncert-hall-01')" role="button" tabindex="0" aria-label="View National Exhibition Lab: Oscilloscope Bench &amp; Crowd Defense in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-NCERT-HALL-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10310,11 +10316,11 @@
                   data-badge="Moments"
                   data-tags="VIP Stage, After Ceremony, Mahendra Mali, Raipur Celebration">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-portrait-max-stage-01')" role="button" tabindex="0" aria-label="View Mahendra Mali on Valedictory VIP Stage Sofa in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PORTRAIT-MAX-STAGE-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-trophy" style="color: #f43f5e;"></i>
                 <span>Moments</span>
               </span>
@@ -10369,11 +10375,11 @@
                   data-badge="Moments"
                   data-tags="GCERT State Gold Medal, First Prize Gujarat, Batteryless Car, Gandhinagar">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-gcert-gold-01')" role="button" tabindex="0" aria-label="View GCERT Gujarat State Science Fair Gold Medal Stall #47-55 in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-GCERT-GOLD-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-trophy" style="color: #f59e0b;"></i>
                 <span>Moments</span>
               </span>
@@ -10428,11 +10434,11 @@
                   data-badge="Moments"
                   data-tags="Exhibition Friends, Science Community, National Delegation, Memories">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-campus-friends-01')" role="button" tabindex="0" aria-label="View Exhibition Hall Farewell Selfie with Participant Friend in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAMPUS-FRIENDS-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-trophy" style="color: #f43f5e;"></i>
                 <span>Moments</span>
               </span>
@@ -10487,11 +10493,11 @@
                   data-badge="Moments"
                   data-tags="Academic Seminar, Technical Defense, Engineering Presentation, Higher Education">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-academic-seminar-01')" role="button" tabindex="0" aria-label="View Academic Classroom Engineering Seminar Presentation in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> ACADEMIC-SEMINAR-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f59e0b;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f59e0b;">
                 <i class="fa-solid fa-trophy" style="color: #f59e0b;"></i>
                 <span>Moments</span>
               </span>
@@ -10546,11 +10552,11 @@
                   data-badge="Moments"
                   data-tags="Valedictory Ceremony, NCERT Stage, JNNSMEE 2019, National Scientists">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-ncert-stage-01')" role="button" tabindex="0" aria-label="View 46th JNNSMEE Grand Valedictory Award Ceremony Stage in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-NCERT-STAGE-01</span>
                 <span class="pin-year-badge">2019</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10618,11 +10624,11 @@
                   data-badge="Tech"
                   data-tags="Coil Alignment, Suspension Tuning, Wireless Energy Transfer, Scale Model">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-proto-solar-car-03')" role="button" tabindex="0" aria-label="View Ground Proximity Alignment of Scale Electric Car on Induction Track in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> PROTO-SOLAR-CAR-03</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #a855f7;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #a855f7;">
                 <i class="fa-solid fa-microchip" style="color: #a855f7;"></i>
                 <span>Tech</span>
               </span>
@@ -10677,11 +10683,11 @@
                   data-badge="Moments"
                   data-tags="Techfest World MUN, IIT Bombay, National Conclave, Mumbai Arena">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-iitb-banner-01')" role="button" tabindex="0" aria-label="View Techfest World MUN Banner at IIT Bombay Main Arena in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-IITB-BANNER-01</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10736,11 +10742,11 @@
                   data-badge="Moments"
                   data-tags="IIT Gandhinagar, Amalthea 2018, Robotics Summit, Live Demonstration, Engineering Conclave">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-iitgn-amalthea-01')" role="button" tabindex="0" aria-label="View IIT Gandhinagar Amalthea Technical Summit Robotics Demonstration in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-IITGN-AMALTHEA-01</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10795,11 +10801,11 @@
                   data-badge="Moments"
                   data-tags="IIT Bombay, Techfest, World MUN, Powai Mumbai, National Technical Summit">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-iitb-mun-01')" role="button" tabindex="0" aria-label="View IIT Bombay Techfest World MUN Landmark Photo in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-IITB-MUN-01</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10854,11 +10860,11 @@
                   data-badge="Moments"
                   data-tags="IIT Bombay Cafeteria, Techfest Lunch, Student Fellowship, Mumbai">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-campus-iitb-lunch-01')" role="button" tabindex="0" aria-label="View IIT Bombay Open Cafeteria Lunch with Teammate in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> CAMPUS-IITB-LUNCH-01</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #f43f5e;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #f43f5e;">
                 <i class="fa-solid fa-trophy" style="color: #f43f5e;"></i>
                 <span>Moments</span>
               </span>
@@ -10913,11 +10919,11 @@
                   data-badge="Moments"
                   data-tags="IIT Bombay Main Gate, Indian Institute of Technology, Powai Landmark, Proud Milestone">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-iitb-maingate-01')" role="button" tabindex="0" aria-label="View IIT Bombay Main Gate Landmark Memorial Photo in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-IITB-MAINGATE-01</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -10972,11 +10978,11 @@
                   data-badge="Moments"
                   data-tags="District Science Fair, Judges Review, First Prize, Circuit Explanation">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-dist-defense-01')" role="button" tabindex="0" aria-label="View District Science Fair: Presenting Circuit Principles to Judges in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-DIST-DEFENSE-01</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -11031,11 +11037,11 @@
                   data-badge="Moments"
                   data-tags="Exhibition Crowd, Live Demonstration, Banaskantha, First Rank">
             <div class="pin-media-wrapper" onclick="openGalleryLightbox('gallery-honor-dist-defense-02')" role="button" tabindex="0" aria-label="View District Science Fair: Crowd Gathered at Demonstration Booth in fullscreen">
-              <div class="pin-badge-group">
+              <div class="pin-badge-group" aria-hidden="true">
                 <span class="pin-code-badge"><i class="fa-solid fa-fingerprint"></i> HONOR-DIST-DEFENSE-02</span>
                 <span class="pin-year-badge">2018</span>
               </div>
-              <span class="pin-cat-tag" style="border-color: #38bdf8;">
+              <span class="pin-cat-tag" aria-hidden="true" style="border-color: #38bdf8;">
                 <i class="fa-solid fa-trophy" style="color: #38bdf8;"></i>
                 <span>Moments</span>
               </span>
@@ -11386,6 +11392,19 @@
         if (e.key === 'Escape') closeLightbox();
         if (e.key === 'ArrowLeft') showLightboxIndex(currentLightboxIndex - 1);
         if (e.key === 'ArrowRight') showLightboxIndex(currentLightboxIndex + 1);
+      });
+
+      // Keyboard support for gallery image/video cards
+      allCards.forEach(function (card) {
+        var mediaWrap = card.querySelector('.pin-media-wrapper');
+        if (mediaWrap) {
+          mediaWrap.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openGalleryLightbox(card.id);
+            }
+          });
+        }
       });
 
       // Expose globally

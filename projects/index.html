@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-T4QKFS53YQ"></script>
   <script>
@@ -12,9 +15,6 @@
       'cookie_flags': 'SameSite=Lax;Secure'
     });
   </script>
-
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
   <title>Projects &amp; Applications | Mahendra Mali (Max)</title>
   <meta name="description" content="Explore 20 production engineering systems by Mahendra Mali (Max) including MaxNet-Router-OS, MaxAI On-Device AI, CellLock-5G, and Go Port Proxy.">
@@ -48,7 +48,8 @@
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
   <!-- Schema.org JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -177,6 +178,47 @@
       border: 0;
       display: block;
     }
+    .seo-video-facade {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border: 0;
+      background: #05070d;
+      cursor: pointer;
+      display: block;
+    }
+    .seo-video-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+    .seo-video-facade:hover img {
+      transform: scale(1.02);
+      opacity: 0.9;
+    }
+    .seo-video-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(5, 7, 13, 0.25);
+    }
+    .seo-video-play-btn {
+      width: 64px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(239, 68, 68, 0.94);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
       transform: translateY(-2px);
     }
     .seo-actions { display: flex; gap: 14px; justify-content: center; margin-top: 36px; flex-wrap: wrap; }
@@ -226,7 +268,11 @@
         <div class="meta-tag-list"><span class="meta-tag">OpenWrt</span> <span class="meta-tag">Linux 6.18</span> <span class="meta-tag">Qualcomm IPQ9574</span> <span class="meta-tag">MediaTek MT7986A</span> <span class="meta-tag">5G Tethering</span> <span class="meta-tag">Jio AX6000</span> <span class="meta-tag">Wi-Fi 6</span> <span class="meta-tag">Networking</span></div>
         <p><strong>Project Links:</strong> <a href="https://ohhmax.github.io/maxnet" target="_blank" rel="noopener">Live Demo / Docs</a> &bull; <a href="https://github.com/ohhmax/maxnet" target="_blank" rel="noopener">GitHub Repository</a> &bull; <a href="https://gitlab.com/ohhmax/maxnet" target="_blank" rel="noopener">GitLab Repository</a> &bull; <a href="https://youtu.be/CAdfNm7PBDw" target="_blank" rel="noopener">YouTube Video</a></p>
         <div class="seo-video-frame">
-          <iframe src="https://www.youtube-nocookie.com/embed/CAdfNm7PBDw?rel=0" title="MAXNET Router OS - Jio AirFiber Setup and Features Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <button type="button" class="seo-video-facade" aria-label="Play MAXNET Router OS YouTube Video Demonstration" onclick="var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/CAdfNm7PBDw?autoplay=1&rel=0';f.title='MAXNET Router OS - Jio AirFiber Setup and Features Video';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;this.parentNode.replaceChild(f,this);">
+            <img src="https://i.ytimg.com/vi/CAdfNm7PBDw/hqdefault.jpg" alt="MAXNET Router OS YouTube Video Preview" width="480" height="360" loading="lazy">
+            <span class="seo-video-play" aria-hidden="true"><span class="seo-video-play-btn">&#9654;</span></span>
+          </button>
+          <noscript><iframe src="https://www.youtube-nocookie.com/embed/CAdfNm7PBDw?rel=0" title="MAXNET Router OS - Jio AirFiber Setup and Features Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
         </div>
       </div>
       <div class="seo-card-item">

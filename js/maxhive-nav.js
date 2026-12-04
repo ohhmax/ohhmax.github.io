@@ -224,6 +224,7 @@
 
   function triggerMicroHaptic(pattern = [8]) {
     if (!userHasInteracted) return;
+    if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
     if (typeof navigator !== 'undefined' && navigator.vibrate) {
       try {
         // Modern subtle 8ms micro-pulse (crisp tick, never jarring)
