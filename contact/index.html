@@ -177,7 +177,7 @@
   <!-- Instant Browser Redirect to Full Interactive Single-Page App -->
   <script>
     (function() {
-      var isBot = /bot|googlebot|bingbot|crawler|spider|slurp|facebookexternalhit|whatsapp|telegram|twitterbot|slackbot|discordbot|applebot/i.test(navigator.userAgent);
+      var isBot = /bot|google|bingpreview|yahoo|yandex|duckduck|crawler|spider|slurp|facebookexternalhit|whatsapp|telegram|twitterbot|slackbot|discordbot|applebot|lighthouse/i.test(navigator.userAgent);
       if (!isBot && window.location.search.indexOf('no_redirect=1') === -1) {
         window.location.replace('/#contact');
       }

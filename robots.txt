@@ -145,9 +145,8 @@ Allow: /
 User-agent: Diffbot
 Allow: /
 
-# Canonical Sitemaps & Structured AI Manifests
+# Canonical Sitemap & Structured AI Manifests
 Sitemap: https://ohhmax.github.io/sitemap.xml
-Sitemap: https://ohhmax.github.io/assets/xml/sitemap.xml
 
 # AI Agent Knowledge Graph & Grounding Context
 # LLM Dossier: https://ohhmax.github.io/llms.txt
