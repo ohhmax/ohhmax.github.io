@@ -1,41 +1,30 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://ohhmax.github.io/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/about/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/projects/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/resume/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/gallery/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/milestones/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/testimonials/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/contact/</loc>
-  </url>
-
-  <url>
-    <loc>https://ohhmax.github.io/maxnet/</loc>
-  </url>
-
+    <url>
+        <loc>https://ohhmax.github.io/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/about/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/projects/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/resume/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/gallery/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/milestones/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/testimonials/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/contact/</loc>
+    </url>
+    <url>
+        <loc>https://ohhmax.github.io/maxnet/</loc>
+    </url>
 </urlset>
